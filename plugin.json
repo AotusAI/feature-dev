@@ -1,0 +1,36 @@
+{
+  "name": "feature-dev",
+  "version": "1.0.0",
+  "description": "Guided feature development: discovery, codebase exploration, architecture options, implementation plan and review.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "commands": "commands",
+  "agents": "agents",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "Workflow",
+      "Architecture"
+    ],
+    "icon": "icon.svg",
+    "capuchinPreferred": [
+      "commands/feature.md"
+    ]
+  },
+  "homepage": "https://github.com/AotusAI/feature-dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/feature-dev.git"
+  }
+}
